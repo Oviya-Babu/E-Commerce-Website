@@ -1,0 +1,210 @@
+.promotions { 
+  padding: 0 6% 1.8rem;
+  margin-top: 1rem;
+}
+
+.promo-stage {
+  position: relative;
+  height: 400px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.15);
+}
+
+.promo-slide { 
+  position: absolute; 
+  inset: 0; 
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.promo-slide.active { 
+  opacity: 1;
+}
+
+.promo-slide img { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  display: block; 
+}
+
+.promo-overlay {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 24px 32px;
+  border-radius: 20px;
+  max-width: 480px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.15);
+}
+
+.promo-sub {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.promo-title {
+  margin: 0.5rem 0 0;
+  color: #0f172a;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  line-height: 1.1;
+}
+
+.promo-cta {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* Dots indicator */
+.promo-dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.promo-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  transition: background 0.3s ease;
+}
+
+.promo-dots span.active {
+  background: white;
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+@media (max-width: 760px) {
+  .promo-stage {
+    height: 300px;
+  }
+  
+  .promo-overlay {
+    left: 16px;
+    bottom: 16px;
+    padding: 16px 20px;
+    max-width: 90%;
+  }
+  
+  .promo-title {
+    font-size: 1.5rem;
+  }
+}
+
+.promo-stage {
+  position: relative;
+  min-height: 340px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(15, 23, 42, 0.14);
+  background: linear-gradient(135deg, #0f172a, #1d4ed8 40%, #db2777);
+}
+
+.promo-slide {
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.promo-slide img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+  filter: saturate(1.1) contrast(1.04) brightness(0.82);
+}
+
+.promo-overlay {
+  position: absolute;
+  left: 36px;
+  bottom: 28px;
+  right: 36px;
+  color: white;
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+.promo-title {
+  font-size: clamp(1.6rem, 3.4vw, 2.6rem);
+  margin: 0;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.promo-sub {
+  font-weight: 700;
+  color: #ffd6c2;
+  margin-bottom: 6px;
+}
+
+.promo-cta {
+  display: inline-flex;
+  margin-top: 0.9rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.92);
+  font-weight: 850;
+}
+
+.promo-slide:not(.active) {
+  pointer-events: none;
+}
+
+.promo-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.1));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.promo-dots {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+}
+
+.promo-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.promo-dots span.active {
+  width: 28px;
+  background: #ffffff;
+}
+
+@media (max-width: 760px) {
+  .promo-stage,
+  .promo-slide img {
+    height: 240px;
+    min-height: 240px;
+  }
+
+  .promo-overlay {
+    left: 18px;
+    bottom: 14px;
+    right: 18px;
+  }
+}

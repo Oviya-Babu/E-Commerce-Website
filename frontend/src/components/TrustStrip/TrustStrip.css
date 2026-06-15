@@ -1,0 +1,44 @@
+.trust-strip {
+  padding: 1.2rem 6% 1.6rem;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.trust-card {
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(250,250,255,0.96));
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(2,6,23,0.04);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.trust-icon {
+  font-size: 1.8rem;
+}
+
+.trust-card strong {
+  display: block;
+  color: #0f172a;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.trust-card span {
+  color: var(--color-muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .trust-grid { grid-template-columns: 1fr; }
+}

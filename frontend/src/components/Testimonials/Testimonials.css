@@ -1,0 +1,73 @@
+.testimonials { 
+  padding: 3rem 0;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.testimonials .section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.testimonials .section-header p {
+  margin: 0 0 0.5rem;
+  color: var(--color-accent);
+  font-weight: 800;
+}
+
+.testimonials .section-header h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.test-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: var(--color-surface);
+  box-shadow: 0 12px 30px rgba(2,6,23,0.06);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.test-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid var(--color-accent);
+  box-shadow: 0 6px 16px rgba(239, 68, 68, 0.2);
+}
+
+.test-card p {
+  margin: 0 0 0.75rem;
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.test-card footer {
+  color: var(--color-muted);
+  font-weight: 800;
+  font-style: normal;
+}
+
+@media (max-width: 900px) {
+  .test-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .test-grid {
+    grid-template-columns: 1fr;
+  }
+}
